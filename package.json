@@ -1,0 +1,13 @@
+{
+  "name": "ascii-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny animated ASCII creatures for curl",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
